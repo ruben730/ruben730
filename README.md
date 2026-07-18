@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Rubén 👋
 
-<!--
-**ruben730/ruben730** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-year Computer Science & Software Engineering Student at Universidad Rey Juan Carlos.
 
-Here are some ideas to get you started:
+I'm interested in **Backend Development**, **Software Engineering**, and **Full-Stack Web Development**. I enjoy building scalable applications, learning new technologies, and writing clean, maintainable code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+**Java • C • Python • JavaScript • TypeScript**
+
+**Spring Boot • React • Node.js • Express • REST APIs**
+
+**MySQL • PostgreSQL • MongoDB • Docker • Git • Linux**
+
+📍 Madrid, Spain
+
+💼 <https://www.linkedin.com/in/ruben-r-m>
+
+📧 **rubenruizmartin.05@gmail.com**
