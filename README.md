@@ -1,19 +1,53 @@
-# Hi, I'm Rubén 👋
+<h1 align="center">Hi, I'm Rubén Ruiz 👋</h1>
 
-🎓 Final-year Computer Science & Software Engineering Student at Universidad Rey Juan Carlos.
+<p align="center">
+  <b>Computer Science & Software Engineering Student</b><br>
+  Universidad Rey Juan Carlos · Madrid, Spain
+</p>
 
-I'm interested in **Backend Development**, **Software Engineering**, and **Full-Stack Web Development**. I enjoy building scalable applications, learning new technologies, and writing clean, maintainable code.
+<p align="center">
+  <a href="https://www.linkedin.com/in/ruben-r-m">LinkedIn</a> •
+  <a href="mailto:rubenruizmartin.05@gmail.com">Email</a>
+</p>
 
-### Tech Stack
+---
 
-**Java • C • Python • JavaScript • TypeScript**
+## 👨‍💻 About Me
 
-**Spring Boot • React • Node.js • Express • REST APIs**
+I'm a final-year **Computer Science & Software Engineering** student with a strong interest in **Backend Development**, **Software Engineering**, and **Full-Stack Web Development**.
 
-**MySQL • PostgreSQL • MongoDB • Docker • Git • Linux**
+I enjoy designing scalable applications, learning new technologies, and solving technical problems through clean and maintainable code.
 
-📍 Madrid, Spain
+📌 **Currently looking for Software Engineering internships.**
 
-💼 <https://www.linkedin.com/in/ruben-r-m>
+---
 
-📧 **rubenruizmartin.05@gmail.com**
+## 🛠️ Tech Stack
+
+**Languages**
+
+`Java` `C` `Python` `JavaScript` `TypeScript`
+
+**Backend**
+
+`Spring Boot` `Node.js` `Express` `REST APIs`
+
+**Frontend**
+
+`React` `HTML5` `CSS3` `Bootstrap`
+
+**Databases**
+
+`MySQL` `PostgreSQL` `MongoDB`
+
+**Tools**
+
+`Git` `GitHub` `Docker` `Linux`
+
+---
+
+## 📫 Contact
+
+💼 **LinkedIn:** https://www.linkedin.com/in/ruben-r-m
+
+📧 **Email:** rubenruizmartin.05@gmail.com
