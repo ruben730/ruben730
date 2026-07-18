@@ -1,4 +1,4 @@
-# Hi, I'm Rubén 👋
+# Hi, I'm Rubén
 
 🎓 Final-year Computer Science & Software Engineering student at Universidad Rey Juan Carlos.
 
